@@ -1,0 +1,8 @@
+{
+  "name": "TaskFlow: OffBit Dimensional",
+  "description": "A high-performance agency workflow manager with a 3D glassmorphic UI, real-time Kanban synchronization, and an advanced task management engine.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
